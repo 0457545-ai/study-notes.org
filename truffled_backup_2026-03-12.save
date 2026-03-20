@@ -1,0 +1,24 @@
+{
+  "exportedAt": "2026-03-12T16:54:28.662Z",
+  "userAgent": "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+  "cookies": {
+    "cbLDBex": "1",
+    "_ga": "GA1.1.199980092.1773334410",
+    "hu8935j4i9fq3hpuj9q39": "true",
+    "dom3ic8zudi28v8lr6fgphwffqoz0j6c": "0e2a57ad-487e-4845-9610-a11a2336f962%3A2%3A1",
+    "pp_main_3f3236be1ec5673d9ed3582262c4dab9": "1",
+    "sb_main_1eca0b39c37917b7f099788bd311eae3": "1",
+    "sb_count_1eca0b39c37917b7f099788bd311eae3": "1",
+    "pp_sub_3f3236be1ec5673d9ed3582262c4dab9": "1",
+    "s9ifs0idfjlwfie32dekl": "1",
+    "_ga_PXHK7Q7G3Z": "GS2.1.s1773334410$o1$g1$t1773334449$j21$l0$h0"
+  },
+  "localStorage": {
+    "panicUrl": "https://www.google.com",
+    "bare-mux-path": "/baremux/worker.js"
+  },
+  "sessionStorage": {
+    "prefix": "192"
+  },
+  "caches": {}
+}

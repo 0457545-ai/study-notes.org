@@ -1,0 +1,21 @@
+{
+  "cookies": {
+    "cbLDBex": "1"
+  },
+  "localStorage": {
+    "site_version": "2026-02-04-1",
+    "nebuloAchievements": "{\"unlocked\":[\"first_launch\",\"folder_opener\",\"settings_explorer\"],\"progress\":{\"app_explorer\":[\"browser\",\"games\",\"settings\"],\"max_windows\":1,\"windows_minimized\":2}}",
+    "CustomName": "Home",
+    "clickoff": "true",
+    "particles": "true",
+    "ab": "true",
+    "CustomIcon": "/assets/img/nebulologo.png",
+    "transport": "epoxy",
+    "firstOpen": "true",
+    "url": "/uv/service/hvtrs8%2F-tmtclhepkdaae%2Ccmm-",
+    "nebuloSearchHistory": "[\"https://totaljerkface.com/\",\"/search\"]",
+    "bare-mux-path": "/baremux/worker.js"
+  },
+  "exportDate": "2026-03-05T18:15:39.004Z",
+  "version": "Nebulo Settings v1.0"
+}
